@@ -1,0 +1,98 @@
+#LancamentoFilmes > h2{
+    margin-left: 10px;
+}
+
+#LancamentoFilmes{
+    display: flex;
+
+    width: 1200px;
+
+    flex-direction: row;
+
+    align-items: center;
+
+    margin-top: 30px;
+    margin-left: 20px;
+    
+
+    border-radius: 3px;
+
+
+    background-color: rgb(153, 177, 177);
+
+
+}
+#Container{
+    display: flex;
+    
+    width: 1200px;
+
+    overflow: hidden;
+
+
+    gap: 10px;
+
+    
+    margin-left: 20px ;
+
+    
+}
+.Container{
+    display: flex;
+    
+    width: 1200px;
+
+    overflow: auto;
+
+
+    gap: 10px;
+
+    
+    margin-left: 20px ;
+
+    
+}
+.Container::-webkit-scrollbar-track{
+    background: rgb(63, 63, 63);
+    
+}
+
+.Cards{
+    display: flex;
+    align-items: start;
+
+    flex-direction: column;
+
+    margin-top: 30px;
+    margin-left: 10px;
+    
+    margin-bottom: 50px;
+
+    width: 230px;
+    
+
+    aspect-ratio: 3 / 4;
+
+    border-radius: 5px;
+
+    
+}
+.img{
+    width: 140px;
+
+    border-radius: 0px 0px 5px 5px;
+}
+.Tcads{
+    width: 100%;
+    height: 15px;
+    font-size: 80%;
+    text-align: center;
+    
+    aspect-ratio: 3/4;
+
+    border-radius: 5px 5px 0px 0px;    
+    
+    color: white;
+
+    background-color: rgb(63, 63, 63);
+}
